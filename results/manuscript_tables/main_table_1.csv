@@ -1,0 +1,5 @@
+Subset,No. of patients,NET,Leiomyoma,Lipoma,NonNeoplasm,Purpose
+Training set,453,319,18,68,48,Model training
+Validation set,94,68,3,14,9,Model selection
+Test set,94,68,3,14,9,Final evaluation
+Paired EUS test subset,58,43,2,8,5,Modality comparison and degradation experiments

@@ -1,0 +1,4 @@
+Model,Training setting,Clean Acc,Blur sigma=8 Acc,Interpretation
+Independent WLE-only,Standalone Swin-T trained on WLE images,0.793,0.690,Surface-image baseline; vulnerable to blur
+Independent EUS-only,Standalone ResNet-18 trained on EUS images,0.707,N/A,Structural baseline; not affected by WLE blur
+Full EAF,EUS-guided asymmetric fusion,0.862,0.862,Proposed model

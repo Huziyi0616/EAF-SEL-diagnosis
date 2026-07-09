@@ -1,0 +1,8 @@
+Baseline,Clean Acc,Blur sigma=8 Acc
+Concat MLP,0.724,0.759
+Late-logit fusion,0.793,0.724
+Cross-Attention Fusion,0.845,0.828
+MMTM,0.810,0.845
+Perceiver,0.810,0.810
+MedViT-inspired feature-token transformer,0.793,0.810
+Full EAF,0.862,0.862

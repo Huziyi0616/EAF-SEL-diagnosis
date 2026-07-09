@@ -1,0 +1,10 @@
+Item,Setting
+WLE encoder,ImageNet-pretrained Swin-T; 768-dimensional feature vector
+EUS encoder,ImageNet-pretrained ResNet-18; 512-dimensional feature vector; frozen during fusion training
+Patient-level aggregation,Up to 3 frames per modality; mean pooling
+Shared token dimension,128
+Cross-modal attention,EUS-query Transformer fusion; 4 heads
+Classification task,"Primary four-class task: NET, leiomyoma, lipoma, and non-neoplastic lesion"
+Loss weights,"alpha = 0.4 for binary loss, beta = 0.4 for four-class loss, and gamma = 0.2 for EUS auxiliary four-class regularization"
+Training settings,AdamW optimizer; learning rate 3 × 10-4; weight decay 1 × 10-4; batch size 32; 80 epochs
+Model selection,Checkpoint selected by validation four-class accuracy

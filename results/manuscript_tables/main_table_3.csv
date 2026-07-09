@@ -1,0 +1,8 @@
+ID,Configuration,Clean Acc,Blur sigma=8 Acc,Purpose
+A1,Full EAF,0.862,0.862,Reference
+A2,"No gate, fixed 0.5/0.5 fusion",0.828,0.828,Gate contribution
+A3,No EUS auxiliary loss (gamma = 0),0.845,0.845,EUS auxiliary supervision
+A4,No EUS dropout,0.793,0.793,Modality-dropout regularization
+A5,WLE-query architecture ablation,0.845,0.845,EUS-primary query design
+A6,Attention pooling instead of mean pooling,0.828,0.828,Frame aggregation strategy
+A7,Loss weights alpha:beta:gamma = 0.3:0.5:0.2,0.828,0.828,Loss-weight sensitivity

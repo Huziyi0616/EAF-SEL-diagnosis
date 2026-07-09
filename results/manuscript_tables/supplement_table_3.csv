@@ -1,0 +1,25 @@
+Model,Scenario,4-class Acc,McNemar p,n01,n10
+No EUS auxiliary loss (gamma = 0),clean,0.845,1.0000,2,1
+No EUS auxiliary loss (gamma = 0),Blur sigma = 8,0.845,1.0000,2,1
+Loss weights alpha:beta:gamma = 0.3:0.5:0.2,clean,0.828,0.6250,3,1
+Loss weights alpha:beta:gamma = 0.3:0.5:0.2,Blur sigma = 8,0.828,0.6250,3,1
+No EUS dropout,clean,0.793,0.2188,5,1
+No EUS dropout,Blur sigma = 8,0.793,0.2188,5,1
+No gate,clean,0.828,0.6250,3,1
+No gate,Blur sigma = 8,0.828,0.6250,3,1
+WLE-query ablation,clean,0.845,1.0000,2,1
+WLE-query ablation,Blur sigma = 8,0.845,1.0000,2,1
+Attention pooling,clean,0.828,0.6250,3,1
+Attention pooling,Blur sigma = 8,0.828,0.6250,3,1
+Concat MLP,clean,0.724,0.0215,9,1
+Concat MLP,Blur sigma = 8,0.759,0.0703,7,1
+Late-logit fusion,clean,0.793,0.1250,4,0
+Late-logit fusion,Blur sigma = 8,0.724,0.0078,8,0
+Cross-Attention Fusion,clean,0.845,1.0000,2,1
+Cross-Attention Fusion,Blur sigma = 8,0.828,0.5000,2,0
+MMTM,clean,0.810,0.3750,4,1
+MMTM,Blur sigma = 8,0.845,1.0000,2,1
+Perceiver,clean,0.810,0.3750,4,1
+Perceiver,Blur sigma = 8,0.810,0.2500,3,0
+MedViT-inspired feature-token transformer,clean,0.793,0.1250,4,0
+MedViT-inspired feature-token transformer,Blur sigma = 8,0.810,0.2500,3,0

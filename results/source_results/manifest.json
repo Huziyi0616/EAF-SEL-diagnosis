@@ -1,0 +1,21 @@
+{
+  "outputs": [
+    "eval_results\\revision_strong\\architecture_ablation_report.md",
+    "eval_results\\revision_strong\\binary_stability_explanation.md",
+    "eval_results\\revision_strong\\minority_class_confusion_tables.csv",
+    "eval_results\\revision_strong\\minority_class_error_analysis.md",
+    "eval_results\\revision_strong\\multi_aperture_positioning_report.md",
+    "eval_results\\revision_strong\\per_sample_prediction_identity_blur8.csv",
+    "eval_results\\revision_strong\\per_sample_prediction_identity_clean.csv",
+    "eval_results\\revision_strong\\prediction_identity_report.md",
+    "eval_results\\revision_strong\\revision_decision_report.md",
+    "eval_results\\revision_strong\\simple_fusion_baseline_report.md",
+    "eval_results\\revision_strong\\table_ablation_architecture.csv",
+    "eval_results\\revision_strong\\table_ablation_architecture.md",
+    "eval_results\\revision_strong\\table_naive_and_wle_isolation.csv",
+    "eval_results\\revision_strong\\table_naive_and_wle_isolation.md",
+    "eval_results\\revision_strong\\table_simple_fusion_baselines.csv",
+    "eval_results\\revision_strong\\table_simple_fusion_baselines.md"
+  ],
+  "note": "No existing experimental numbers were modified. New MLP baselines are marked clean-only where degraded WLE features were not available."
+}

@@ -1,0 +1,5 @@
+- EUS-guided asymmetric fusion for SEL diagnosis under WLE degradation
+- EAF maintains 86.2% accuracy under severe WLE motion blur
+- Ablation and 6-baseline comparison validate the asymmetric design
+- EUS structural pathway stabilizes diagnosis when WLE surface cues fail
+- Patient-level fusion with anatomical location as contextual prior

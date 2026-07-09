@@ -1,0 +1,42 @@
+dataset:
+  name: CAD-SEL
+  source_figshare_doi: "https://doi.org/10.6084/m9.figshare.29945483.v4"
+  source_code_repository: "https://github.com/xulouzhe/CAD-SEL"
+  total_patients: 641
+  total_images: 4912
+  classification_endpoint: "four-class patient-level SEL classification"
+  classes:
+    - NET
+    - Leiomyoma
+    - Lipoma
+    - NonNeoplasm
+  note: "NET_G1 and NET_G2 are merged as NET for this study."
+
+split:
+  seed: 42
+  train_patients: 453
+  validation_patients: 94
+  test_patients: 94
+  paired_wle_eus_test_patients: 58
+
+model:
+  name: EUS-guided asymmetric fusion
+  abbreviation: EAF
+  wle_encoder: "ImageNet-pretrained Swin-T"
+  eus_encoder: "ImageNet-pretrained ResNet-18"
+  shared_token_dimension: 128
+  patient_level_aggregation: "up to 3 frames per modality, mean pooling"
+  cross_modal_attention: "EUS-query Transformer fusion, 4 heads"
+  loss_weights:
+    alpha_binary_loss: 0.4
+    beta_four_class_loss: 0.4
+    gamma_eus_auxiliary_loss: 0.2
+
+evaluation:
+  primary_metric: "patient-level four-class accuracy"
+  secondary_metrics:
+    - Macro-F1
+    - per-class recall
+    - exact two-sided McNemar test
+  main_degradation_condition: "WLE motion blur sigma = 8"
+

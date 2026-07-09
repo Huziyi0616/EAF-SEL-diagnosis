@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these reproducibility materials, please cite the associated manuscript and the CAD-SEL dataset."
+title: "EUS-Guided Asymmetric Fusion for CAD-SEL Diagnosis"
+authors:
+  - family-names: "YOUR_FAMILY_NAME"
+    given-names: "YOUR_GIVEN_NAME"
+repository-code: "https://github.com/YOUR_USER/YOUR_REPOSITORY"
+version: "1.0.0"
+date-released: "2026-07-09"
+references:
+  - type: dataset
+    title: "CAD-SEL"
+    doi: "10.6084/m9.figshare.29945483.v4"

@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+pandas
+opencv-python
+scipy
+scikit-learn
+pillow
+tqdm
+matplotlib
+python-docx
+

@@ -1,0 +1,9 @@
+Condition,True class,Pred NET,Pred Leiomyoma,Pred Lipoma,Pred NonNeoplasm
+Clean WLE,NET,43,0,0,0
+Clean WLE,Leiomyoma,0,0,2,0
+Clean WLE,Lipoma,1,0,7,0
+Clean WLE,NonNeoplasm,3,0,2,0
+Motion blur sigma = 8,NET,43,0,0,0
+Motion blur sigma = 8,Leiomyoma,0,0,2,0
+Motion blur sigma = 8,Lipoma,1,0,7,0
+Motion blur sigma = 8,NonNeoplasm,3,0,2,0
